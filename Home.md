@@ -21,7 +21,7 @@
 - Started planning the endpoints for the `recipe-finder-microservice` module
 - Start implementing first endpoints in `recipe-finder-microservice`
 
-### Started planing the endpoints for recipe-finder-microservice`
+### Endpoints for recipe-finder-microservice`
 
 - GET `/hello` (Health check)
 - GET `/ingredients` (List all possible ingredients)
@@ -29,3 +29,6 @@
 - GET `/recipe?ingredients=["cucumber","carrot",...],preferences=["vegetarian","no-lactose",...]` (Get recipes for a certain mix of ingredients and preferences)
 - GET `/recipe/{id}` (Get extended info for a certain recipe) (maybe with redirect URL to external provider)
 
+### ERD for recipe-finder-microservice`
+
+<img width="567" height="212" alt="mampf-macher-erd drawio" src="https://github.com/user-attachments/assets/08e94464-9b9c-494c-86a3-e0678e03113a" />
