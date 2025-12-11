@@ -27,5 +27,5 @@
 - GET `/ingredients` (List all possible ingredients)
 - GET `/preferences` (List all possible preferences)
 - GET `/recipe?ingredients=["cucumber","carrot",...],preferences=["vegetarian","no-lactose",...]` (Get recipes for a certain mix of ingredients and preferences)
-- GET `/recipe/{id}` (Get extended info for a certain recipe)
+- GET `/recipe/{id}` (Get extended info for a certain recipe) (maybe with redirect URL to external provider)
 
