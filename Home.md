@@ -13,3 +13,19 @@
 #### Visualisation
 
 <img width="1000" height="100%" alt="image" src="https://github.com/user-attachments/assets/91443749-c075-4c7e-b87a-0aa6d495e7cc" />
+
+## 11.12.2025
+
+
+- Create backend with microservice structure
+- Started planning the endpoints for the `recipe-finder-microservice` module
+- Start implementing first endpoints in `recipe-finder-microservice`
+
+### Started planing the endpoints for recipe-finder-microservice`
+
+- GET `/hello` (Health check)
+- GET `/ingredients` (List all possible ingredients)
+- GET `/preferences` (List all possible preferences)
+- GET `/recipe?ingredients=["cucumber","carrot",...],preferences=["vegetarian","no-lactose",...]` (Get recipes for a certain mix of ingredients and preferences)
+- GET `/recipe/{id}` (Get extended info for a certain recipe)
+
