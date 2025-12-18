@@ -39,5 +39,8 @@ My tasks are to set up the project and do the recipe finder microservice
 
 Today, I achieved the following:
 - Create connection to DB and create SQL file that generates scheme
+   - Entities
+   - Repositories
+   - Configuration
 - Start with the basic endpoints
 - Collect recipe data online
