@@ -1,4 +1,6 @@
-# Work Journal
+# Work Journal (Stephan)
+My tasks are to set up the project and do the recipe finder microservice
+
 ## 04.12.2025
 ### Project Definition
 
