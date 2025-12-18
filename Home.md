@@ -45,4 +45,4 @@ Today, I achieved the following:
    - Services
    - Configuration
    - Delegate
-- Add relevant tests
+- Added relevant tests
