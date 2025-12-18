@@ -34,3 +34,10 @@ My tasks are to set up the project and do the recipe finder microservice
 ### ERD for recipe-finder-microservice`
 
 <img width="567" height="212" alt="mampf-macher-erd drawio" src="https://github.com/user-attachments/assets/08e94464-9b9c-494c-86a3-e0678e03113a" />
+
+## 18.12.2025 (Stephan)
+
+Today, I achieved the following:
+- Create connection to DB and create SQL file that generates scheme
+- Start with the basic endpoints
+- Collect recipe data online
