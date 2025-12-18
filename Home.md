@@ -43,4 +43,4 @@ Today, I achieved the following:
    - Repositories
    - Configuration
 - Finished V1 of defined endpoints
-- Collect recipe data online
+- Add relevant tests
