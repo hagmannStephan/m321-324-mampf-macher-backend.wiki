@@ -1,7 +1,7 @@
-# Work Journal (Stephan)
+# Work Journal
 My tasks are to set up the project and do the recipe finder microservice
 
-## 04.12.2025
+## 04.12.2025 (Stephan)
 ### Project Definition
 
 - Backend project for "Mampf Macher"
@@ -16,7 +16,7 @@ My tasks are to set up the project and do the recipe finder microservice
 
 <img width="1000" height="100%" alt="image" src="https://github.com/user-attachments/assets/91443749-c075-4c7e-b87a-0aa6d495e7cc" />
 
-## 11.12.2025
+## 11.12.2025 (Stephan)
 
 
 - Create backend with microservice structure
