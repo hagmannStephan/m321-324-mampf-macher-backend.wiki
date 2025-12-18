@@ -28,7 +28,7 @@ My tasks are to set up the project and do the recipe finder microservice
 - GET `/hello` (Health check)
 - GET `/ingredients` (List all possible ingredients)
 - GET `/preferences` (List all possible preferences)
-- GET `/recipe?ingredients=["cucumber","carrot",...],preferences=["vegetarian","no-lactose",...]` (Get recipes for a certain mix of ingredients and preferences) (get returned in order of best match by ingredients (from many matching ingredients to just one matching ingredient), preferences have to be adhered to)
+- GET `/recipe?ingredients="cucumber","carrot",...,preferences="vegetarian","no-lactose",...` (Get recipes for a certain mix of ingredients and preferences) (get returned in order of best match by ingredients (from many matching ingredients to just one matching ingredient), preferences have to be adhered to)
 - GET `/recipe/{id}` (Get extended info for a certain recipe) (maybe with redirect URL to external provider)
 
 ### ERD for recipe-finder-microservice`
@@ -42,5 +42,5 @@ Today, I achieved the following:
    - Entities
    - Repositories
    - Configuration
-- Start with the basic endpoints
+- Finished V1 of defined endpoints
 - Collect recipe data online
