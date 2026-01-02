@@ -46,3 +46,12 @@ Today, I achieved the following:
    - Configuration
    - Delegate
 - Added relevant tests
+
+## 1.1.2026+ (Stephan)
+- Deployment of Micro Services to VPS with mock data via automatic workflow that runs on main
+ - `recipe-finder`: http://83.228.192.104:18081/
+ - `store-items`: http://83.228.192.104:18083/
+ - `store-checkout`: http://83.228.192.104:18082/
+- Automatically init data in database on deployment
+- Micro Service recipe-finder finished
+   - Start the App with `SPRING_PROFILES_ACTIVE=dev mvn spring-boot:run` locally
