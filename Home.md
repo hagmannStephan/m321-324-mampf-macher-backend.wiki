@@ -55,3 +55,21 @@ Today, I achieved the following:
 - Automatically init data in database on deployment
 - Micro Service recipe-finder finished
      - Start the App with `SPRING_PROFILES_ACTIVE=dev mvn spring-boot:run` locally
+
+## 09.01.2026 (Edgar)
+- Implemented endpoints in the `items-store-microservice` module
+
+### Endpoints for items-store-microservice`
+- GET (`/items/{id}`) for getting items by ID
+- GET (`/items/by-ids`) for gettings all items
+- POST (`/items`) for posting these items into checkout
+- POST (`/items/import`) for adding completely new items. Completely unnecessary, but done regardless
+- PUT (`/items/{id}`) for editing items
+- DELETE (`/items/{id}`) for deleting items
+
+- Implemented endpoints in the `checkout-store-microservice` module
+
+### Endpoints for checkout-store-microservice`
+- GET (`/checkout`) for health check
+- GET (`/checkout/preview`) to preview items in checkout
+- POST (`/checkout`) to accept cart and send order. Nothing really happens from this point on, since we won't actually order these items
