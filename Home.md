@@ -61,7 +61,7 @@ Today, I achieved the following:
 - Implemented endpoints in the `checkout-store-microservice` module
 - The structure for those was adapted from the already pre-defined `recipe-finder-microservice`
 - Fixed pipeline so the deployment wouldn't be hung up on tests
-- Each microservice can now be started with `SPRING_PROFILES_ACTIVE=dev mvn spring-boot:run` individually or seperately. 
+- Each microservice can now be started with `SPRING_PROFILES_ACTIVE=dev mvn spring-boot:run` seperately or in combination when run from the parent folder. 
 
 ### Endpoints for items-store-microservice`
 - GET (`/items/{id}`) for getting items by ID
