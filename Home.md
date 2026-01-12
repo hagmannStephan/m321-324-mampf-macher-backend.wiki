@@ -63,7 +63,7 @@ Today, I achieved the following:
 - Fixed pipeline so the deployment wouldn't be hung up on tests
 - Each microservice can now be started with `SPRING_PROFILES_ACTIVE=dev mvn spring-boot:run` seperately or in combination when run from the parent folder. 
 
-### Endpoints for items-store-microservice`
+### Endpoints for `items-store-microservice`
 - GET (`/items/{id}`) for getting items by ID
 - GET (`/items/by-ids`) for gettings all items
 - POST (`/items`) for posting these items into checkout
@@ -71,7 +71,7 @@ Today, I achieved the following:
 - PUT (`/items/{id}`) for editing items
 - DELETE (`/items/{id}`) for deleting items
 
-### Endpoints for checkout-store-microservice`
+### Endpoints for `checkout-store-microservice`
 - GET (`/checkout`) for health check
 - GET (`/checkout/preview`) to preview items in checkout
 - POST (`/checkout`) to accept cart and send order. Nothing really happens from this point on, since we won't actually order these items
