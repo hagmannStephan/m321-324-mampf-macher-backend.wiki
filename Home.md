@@ -58,6 +58,10 @@ Today, I achieved the following:
 
 ## 09.01.2026 (Edgar)
 - Implemented endpoints in the `items-store-microservice` module
+- Implemented endpoints in the `checkout-store-microservice` module
+- The structure for those was adapted from the already pre-defined `recipe-finder-microservice`
+- Fixed pipeline so the deployment wouldn't be hung up on tests
+- Each microservice can now be started with `SPRING_PROFILES_ACTIVE=dev mvn spring-boot:run` individually or seperately. 
 
 ### Endpoints for items-store-microservice`
 - GET (`/items/{id}`) for getting items by ID
@@ -66,8 +70,6 @@ Today, I achieved the following:
 - POST (`/items/import`) for adding completely new items. Completely unnecessary, but done regardless
 - PUT (`/items/{id}`) for editing items
 - DELETE (`/items/{id}`) for deleting items
-
-- Implemented endpoints in the `checkout-store-microservice` module
 
 ### Endpoints for checkout-store-microservice`
 - GET (`/checkout`) for health check
