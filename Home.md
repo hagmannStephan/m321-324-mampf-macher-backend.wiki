@@ -47,6 +47,8 @@ Today, I achieved the following:
    - Delegate
 - Added relevant tests
 
+I also planned the CI/CD-Workflow to look something like this: test > build image > push to ghcr > connect with ssh to server > deploy new images to VPS (with DB persisted)
+
 ## 1.1.2026+ (Stephan)
 - Deployment of Micro Services to VPS with mock data via automatic workflow that runs on main
    - `recipe-finder`: http://83.228.192.104:18081/
