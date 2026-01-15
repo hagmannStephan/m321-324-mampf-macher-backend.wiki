@@ -46,6 +46,7 @@ Today, I achieved the following:
    - Configuration
    - Delegate
 - Added relevant tests
+- In case that we ever need authentication we would use oAuth however because our app currently need no auth, we skipped this step
 
 I also planned the CI/CD-Workflow to look something like this: test > build image > push to ghcr > connect with ssh to server > deploy new images to VPS (with DB persisted)
 
