@@ -38,7 +38,7 @@ My tasks are to set up the project and do the recipe finder microservice
 ## 18.12.2025 (Stephan)
 
 Today, I achieved the following:
-- Create connection to DB and create SQL file that generates scheme
+- Create connection to Postgres-DB (chosen because of relational data we need to store) and create SQL file that generates scheme
 - Finished V1 of defined endpoints
    - Entities
    - Repositories
