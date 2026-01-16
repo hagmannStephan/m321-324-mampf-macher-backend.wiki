@@ -69,7 +69,7 @@ I also planned the CI/CD-Workflow to look something like this: test > build imag
 ### Endpoints for `items-store-microservice`
 - GET (`/items/{id}`) for getting items by ID
 - GET (`/items/by-ids`) for gettings all items
-- POST (`/items`) for posting these items into checkout
+- POST (`/items`) for creating items out of ingrediants and posting them into checkout
 - POST (`/items/import`) for adding completely new items. Completely unnecessary, but done regardless
 - PUT (`/items/{id}`) for editing items
 - DELETE (`/items/{id}`) for deleting items
@@ -78,3 +78,7 @@ I also planned the CI/CD-Workflow to look something like this: test > build imag
 - GET (`/checkout`) for health check
 - GET (`/checkout/preview`) to preview items in checkout
 - POST (`/checkout`) to accept cart and send order. Nothing really happens from this point on, since we won't actually order these items
+
+## 15.01.2026 (Edgar)
+- Made small datatype fixes to `checkout-store-microservice`
+- Fixed small issues in `items-store-microservice`
